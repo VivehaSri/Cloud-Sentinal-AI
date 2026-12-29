@@ -1,0 +1,25 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: cloudsentinel-backend
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/cloudsentinel_ai?useSSL=false&serverTimezone=UTC}
+    username: ${SPRING_DATASOURCE_USERNAME:sentinel}
+    password: ${SPRING_DATASOURCE_PASSWORD:change_me_dev_only}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+cloudsentinel:
+  demo-mode: ${DEMO_MODE:true}
+  ai-service-url: ${AI_SERVICE_URL:http://localhost:8001}
+  cors-origins: ${CORS_ALLOWED_ORIGINS:http://localhost:5173}
+  gemini:
+    api-key: ${GEMINI_API_KEY:}
+    model: ${GEMINI_MODEL:gemini-2.5-flash}
+  aws:
+    region: ${AWS_REGION:us-east-1}
+    read-only-enforced: true

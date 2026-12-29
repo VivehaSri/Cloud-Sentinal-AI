@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# Environment & Secrets (NEVER commit secrets!)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Backend (Java / Maven)
+backend/target/
+*.class
+*.jar
+*.war
+
+# Python AI Service
+ai-service/__pycache__/
+ai-service/**/__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
